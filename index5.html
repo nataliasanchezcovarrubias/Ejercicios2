@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambio color</title>
+    <style>
+    img{
+        height: 200px;
+        width: 200px;
+        margin-left: 450px;
+    }
+
+    h1{
+        margin-top: 50px;
+        margin-left: 550px;
+    }
+
+    div{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            border: 1px solid black;
+            margin-top: 10px;
+        }
+
+
+    </style>
+    <script>
+        function Mostrar(){
+            if(document.getElementById('dibujo').style.display === 'none'){
+                document.getElementById('dibujo').style.display = 'block';
+                document.getElementById('boton').value = 'Ocultar Dibujo';
+            } else {
+                document.getElementById('dibujo').style.display = 'none';
+                document.getElementById('boton').value = 'Mostrar Dibujo';
+            }
+        } 
+    </script>
+</head>
+<body>
+    <h1>Lobo lindo</h1>
+    <hr>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis impedit adipisci iusto, delectus, fugiat, labore rem ex officia nostrum voluptatibus ad harum hic quae ea iste laudantium! Cumque, rerum beatae!</p>
+
+    <input id="btn" type="button" value="Modo de dia" onclick="cambiar();">
+
+    <img id="lobo" src="images/noche.jpeg" alt="noche">
+
+     <hr>
+    
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probando JS</title>
+    <script>
+        //Js interno
+        //Metodos
+        function cambiar(){
+            alert("Buenas noches no despiertes nunca");
+            var texto; //let 
+            var img;
+            if(document.getElementById('btn').value=='Encender'){
+                //true
+                texto="Apagar";
+                img="images/focoencendido1.png";
+
+            }else{
+                //false
+                texto="Encender";
+                img="images/focoapagado.png";
+
+            }
+            document.getElementById('foco').src=img;
+            document.getElementById('btn').value=texto;
+        }
+
+        
+    </script>
+</head>
+<body>
+    <h1>¿Que puedo hacer con JS?</h1>
+
+    <input id="btn" type="button" value="Encender" onclick="cambiar();">
+
+    <img id="foco" src="images/focoapagado.PNG" alt="focoapagado">
+
+
+
+    <!-- <img id="foco2" src="images/focoencendido1.PNG" alt="focoencendido">
+         onclick="alert('Hola mundo con JS');
+
+    <input id="btn" type="button" value="Modal"
+    onclick="alert('Hola mundo con JS'); "> 
+ -->
+ <!--<input id="btn2" type="button" value="Apagar" 
+    onclick="document.getElementById('foco').src='images/focoapagado.png';">-->
+
+    
+</body>
+</html>
